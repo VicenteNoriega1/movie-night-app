@@ -1,0 +1,38 @@
+{
+  "prompt": "Recommend me some horror movies",
+  "toolInput": {
+    "genre": "horror"
+  },
+  "toolOutput": {
+    "basedOn": "Horror movies",
+    "recommendations": [
+      {
+        "title": "The Conjuring",
+        "releaseYear": 2013,
+        "posterUrl": "https://placehold.co/342x513?text=The+Conjuring",
+        "genres": ["Horror", "Thriller"],
+        "briefDescription": "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse.",
+        "whyRecommended": "Highly rated and widely acclaimed by viewers.",
+        "tmdbScore": 7.5
+      },
+      {
+        "title": "A Quiet Place",
+        "releaseYear": 2018,
+        "posterUrl": "https://placehold.co/342x513?text=A+Quiet+Place",
+        "genres": ["Horror", "Science Fiction", "Thriller"],
+        "briefDescription": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
+        "whyRecommended": "Well-received by audiences with strong reviews.",
+        "tmdbScore": 7.4
+      },
+      {
+        "title": "Hereditary",
+        "releaseYear": 2018,
+        "posterUrl": "https://placehold.co/342x513?text=Hereditary",
+        "genres": ["Horror", "Mystery", "Thriller"],
+        "briefDescription": "When the matriarch of the Graham family passes away, her daughter and grandchildren begin to unravel cryptic and increasingly terrifying secrets.",
+        "whyRecommended": "Well-received by audiences with strong reviews.",
+        "tmdbScore": 7.0
+      }
+    ]
+  }
+}

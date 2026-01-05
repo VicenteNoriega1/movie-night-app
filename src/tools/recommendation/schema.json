@@ -1,0 +1,21 @@
+{
+    "type": "object",
+    "properties": {
+        "mood": {
+            "type": "string",
+            "description": "Desired mood or vibe (e.g., funny, scary, heartwarming, intense, relaxing)"
+        },
+        "genre": {
+            "type": "string",
+            "description": "Preferred genre (e.g., horror, comedy, action, drama, sci-fi, romance, thriller)"
+        },
+        "similarTo": {
+            "type": "string",
+            "description": "Title of a movie they want similar recommendations to"
+        },
+        "forAudience": {
+            "type": "string",
+            "description": "Target audience (e.g., kids, family, date night, solo)"
+        }
+    }
+}

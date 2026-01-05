@@ -1,0 +1,15 @@
+{
+    "title": "Movie Recommendations",
+    "description": "Get personalized movie recommendations based on mood, genre, similar films, or audience type. Use this when the user asks for movie suggestions, asks what to watch, wants recommendations based on genre/mood, or asks for movies similar to one they liked.",
+    "invoking": "Finding movie recommendations...",
+    "invoked": "Here are some movie recommendations",
+    "responseText": "I found some great movies for you",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "openWorldHint": false,
+    "securitySchemes": [
+        {
+            "type": "noauth"
+        }
+    ]
+}
